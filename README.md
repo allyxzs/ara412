@@ -10,7 +10,7 @@
     <img alt="Porta" src="https://img.shields.io/badge/web-127.0.0.1%3A4120-7a3b1e">
     <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-blue">
   </p>
-  <img src="assets/demo.gif" width="820" alt="Demo do ARA 412 Ritmo: a pauta ganha uma nota por semana enquanto o metrônomo oscila">
+  <img src="assets/demo.gif" width="820" alt="Demo do ARA 412 Ritmo: folha de partitura sobre madeira escura, compassos ganhando notas enquanto o metrônomo piramidal oscila">
 </div>
 
 ## O que é
@@ -21,10 +21,18 @@ com números: as mensagens dizem o que mudou? Os commits são contidos ou gigant
 A que horas e em que dias o projeto anda? Quais arquivos esquentam de tanto churn?
 Quem assina o quê — e quanto isso está concentrado?
 
-A interface é uma **partitura**: cada semana do histórico vira uma nota na pauta
-(altura = commits da semana, barras ao fundo = churn), com um metrônomo de madeira
-oscilando no andamento do projeto. Semana de recesso aparece como nota apagada,
-quase no rodapé da pauta — o silêncio também faz parte da música.
+A interface é uma **folha de partitura** sobre madeira escura, reconhecível antes
+de ler o título: cabeçalho de edição impressa ("Op. 412"), metrônomo piramidal de
+madeira sobreposto ao canto da folha oscilando no andamento da semana de pico
+(♩ = 98 na demo), e quatro movimentos em vez de cartões e tabelas. No primeiro,
+cada semana é um **compasso** da pauta — clave de sol desenhada à mão em SVG,
+altura da nota = commits, apojatura = merges, cunha sob a pauta = churn, dinâmica
+de *pp* a *ff* pela força da semana. Depois vêm o **teclado das horas** (24 teclas,
+a dourada é o pico), as **vozes** (arquivos quentes e autores em programa de
+concerto, com pontilhado e cunhas de crescendo) e as **correções a lápis
+vermelho** (nota da higiene circulada, mensagens desafinadas sublinhadas).
+Semana de recesso aparece como nota apagada em *pp* — o silêncio também faz
+parte da música. O metrônomo respeita `prefers-reduced-motion`.
 
 ## Valores reais da demo
 
@@ -44,7 +52,7 @@ São as âncoras conferidas pelos testes e pelo gráfico:
 | Concentração | Marina Duarte 32,4% · top 3 = 79,0% · HHI 0,24 |
 | Veredito | “Ritmo bom, com alguns compassos desafinados nas mensagens.” |
 
-![Print da pauta da demo](assets/print.png)
+![Print da folha de partitura da demo](assets/print.png)
 
 ![Gráfico gerado da demo](assets/grafico.svg)
 
@@ -102,7 +110,7 @@ escuta **somente em `127.0.0.1:4120`**. A demo não lê disco nenhum: é sintét
 
 | Rota | Método | Resposta |
 | --- | --- | --- |
-| `/` | GET | interface (partitura + metrônomo) |
+| `/` | GET | interface (folha de partitura + metrônomo piramidal) |
 | `/api/health` | GET | `{"status":"ok","app":"ara412-ritmo","port":4120,"bind":"127.0.0.1"}` |
 | `/api/demo` | GET | relatório completo da demo sintética |
 | `/api/report?repo=/caminho` | GET | relatório do repositório local indicado |
@@ -142,8 +150,8 @@ ara412/
 ├── parse.go              # parser do git log --numstat (delimitadores \x1e/\x1f)
 ├── scan.go               # leitura somente-leitura do repositório local
 ├── demo.go               # histórico sintético determinístico (LCG de semente fixa)
-├── grafico.go            # SVG da pauta, determinístico
-├── web.go                # servidor 127.0.0.1:4120 + API JSON + partitura
+├── grafico.go            # SVG da folha de partitura, determinístico
+├── web.go                # servidor 127.0.0.1:4120 + API JSON + folha de partitura
 ├── ritmo_test.go         # 28 testes
 ├── tools/make_gifs.py    # demo.gif + print.png (PIL, 820×460)
 ├── assets/               # logo.svg, demo.gif, print.png, grafico.svg

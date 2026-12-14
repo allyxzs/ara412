@@ -1,5 +1,23 @@
 # Changelog — ARA 412 Ritmo
 
+## 1.1.0 — 2026-12-14 (redesenho de interface)
+
+- Redesenho completo da apresentação, sem tocar núcleo, CLI, API JSON,
+  testes nem valores: a página vira uma folha de partitura creme sobre
+  madeira escura, com cabeçalho de edição impressa e quatro movimentos
+  no lugar do esqueleto cabeçalho + cartões + tabelas.
+- Pauta com clave de sol desenhada à mão em SVG e um compasso por
+  semana (altura da nota = commits, apojatura = merges, cunha = churn,
+  dinâmica pp–ff); metrônomo piramidal animado no andamento da semana
+  de pico, respeitando `prefers-reduced-motion`.
+- Horários como teclado de piano de 24 teclas (pico dourado), arquivos
+  e autores como vozes em programa de concerto com pontilhado, higiene
+  como correções a lápis vermelho com nota circulada e veredito sob a
+  barra final ("Fine").
+- `assets/grafico.svg`, `assets/demo.gif` e `assets/print.png`
+  regenerados na nova identidade (820×460, números da própria demo);
+  gráfico continua determinístico e conferido byte a byte.
+
 ## 1.0.0 — 2026-12-14
 
 - Primeira versão: saúde do histórico Git local em Go 1.22 (só biblioteca padrão).
