@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210">
+  <rect width="820" height="210" fill="#f7f1e3"/>
+  <rect x="10" y="10" width="800" height="190" fill="none" stroke="#8a6d3b" stroke-width="2"/>
+  <!-- pauta ao fundo -->
+  <g stroke="#c9b183" stroke-width="1.3">
+    <line x1="150" y1="62" x2="790" y2="62"/>
+    <line x1="150" y1="84" x2="790" y2="84"/>
+    <line x1="150" y1="106" x2="790" y2="106"/>
+    <line x1="150" y1="128" x2="790" y2="128"/>
+    <line x1="150" y1="150" x2="790" y2="150"/>
+  </g>
+  <!-- metrônomo -->
+  <g>
+    <polygon points="62,28 104,28 128,182 38,182" fill="#7c4f27" stroke="#4a3a22" stroke-width="2"/>
+    <rect x="72" y="44" width="22" height="122" fill="#f3e8cf" stroke="#4a3a22"/>
+    <line x1="83" y1="172" x2="112" y2="58" stroke="#2e2418" stroke-width="3.4"/>
+    <rect x="100" y="66" width="24" height="15" fill="#c9a227" stroke="#4a3a22" transform="rotate(14 112 73)"/>
+    <circle cx="83" cy="172" r="5" fill="#2e2418"/>
+  </g>
+  <!-- notas -->
+  <g fill="#7a3b1e">
+    <ellipse cx="668" cy="118" rx="11" ry="7.5" transform="rotate(-18 668 118)"/>
+    <rect x="677" y="72" width="3" height="46"/>
+    <path d="M 680 72 q 15 4 13 19 q -2 -11 -13 -13 z"/>
+    <ellipse cx="724" cy="96" rx="11" ry="7.5" transform="rotate(-18 724 96)"/>
+    <rect x="733" y="50" width="3" height="46"/>
+    <path d="M 736 50 q 15 4 13 19 q -2 -11 -13 -13 z"/>
+    <ellipse cx="612" cy="140" rx="11" ry="7.5" fill="#a08b5f" transform="rotate(-18 612 140)"/>
+    <rect x="621" y="94" width="3" height="46" fill="#a08b5f"/>
+  </g>
+  <text x="168" y="104" font-family="Georgia,serif" font-size="54" font-weight="bold" fill="#2e2418">ARA 412 — Ritmo</text>
+  <text x="170" y="140" font-family="Georgia,serif" font-size="22" font-style="italic" fill="#6b5732">o histórico, no compasso · saúde do Git local</text>
+</svg>
