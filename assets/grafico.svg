@@ -1,114 +1,230 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
-<rect width="820" height="460" fill="#f7f1e3"/>
-<rect x="14" y="14" width="792" height="432" fill="none" stroke="#8a6d3b" stroke-width="2"/>
-<text x="410" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#2e2418">ARA 412 — Ritmo</text>
-<text x="410" y="80" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#6b5732">batidas por semana · demo sintética determinística</text>
-<rect x="79.9" y="249.0" width="25.2" height="35.0" fill="#d9c49a" opacity="0.65"/>
-<rect x="124.9" y="253.1" width="25.2" height="30.9" fill="#d9c49a" opacity="0.65"/>
-<rect x="169.9" y="197.5" width="25.2" height="86.5" fill="#d9c49a" opacity="0.65"/>
-<rect x="214.9" y="217.6" width="25.2" height="66.4" fill="#d9c49a" opacity="0.65"/>
-<rect x="259.9" y="241.7" width="25.2" height="42.3" fill="#d9c49a" opacity="0.65"/>
-<rect x="304.9" y="199.9" width="25.2" height="84.1" fill="#d9c49a" opacity="0.65"/>
-<rect x="349.9" y="256.5" width="25.2" height="27.5" fill="#d9c49a" opacity="0.65"/>
-<rect x="394.9" y="221.9" width="25.2" height="62.1" fill="#d9c49a" opacity="0.65"/>
-<rect x="439.9" y="283.4" width="25.2" height="0.6" fill="#d9c49a" opacity="0.65"/>
-<rect x="484.9" y="168.1" width="25.2" height="115.9" fill="#d9c49a" opacity="0.65"/>
-<rect x="529.9" y="258.0" width="25.2" height="26.0" fill="#d9c49a" opacity="0.65"/>
-<rect x="574.9" y="219.3" width="25.2" height="64.7" fill="#d9c49a" opacity="0.65"/>
-<rect x="619.9" y="250.7" width="25.2" height="33.3" fill="#d9c49a" opacity="0.65"/>
-<rect x="664.9" y="134.0" width="25.2" height="150.0" fill="#d9c49a" opacity="0.65"/>
-<rect x="709.9" y="259.3" width="25.2" height="24.7" fill="#d9c49a" opacity="0.65"/>
-<rect x="754.9" y="246.9" width="25.2" height="37.1" fill="#d9c49a" opacity="0.65"/>
-<line x1="46" y1="150" x2="796" y2="150" stroke="#4a3a22" stroke-width="1.4"/>
-<line x1="46" y1="172" x2="796" y2="172" stroke="#4a3a22" stroke-width="1.4"/>
-<line x1="46" y1="194" x2="796" y2="194" stroke="#4a3a22" stroke-width="1.4"/>
-<line x1="46" y1="216" x2="796" y2="216" stroke="#4a3a22" stroke-width="1.4"/>
-<line x1="46" y1="238" x2="796" y2="238" stroke="#4a3a22" stroke-width="1.4"/>
-<text x="52" y="252" font-family="Georgia,serif" font-size="86" fill="#2e2418">𝄞</text>
-<text x="104" y="196" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#2e2418">4</text>
-<text x="104" y="232" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#2e2418">4</text>
-<line x1="119.5" y1="143.7" x2="119.5" y2="101.7" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 119.5 101.7 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="110.5" cy="143.7" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 110.5 143.7)"/>
-<text x="110.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">10</text>
-<text x="110.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W02</text>
-<line x1="164.5" y1="153.1" x2="164.5" y2="111.1" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 164.5 111.1 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="155.5" cy="153.1" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 155.5 153.1)"/>
-<text x="155.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">9</text>
-<text x="155.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W03</text>
-<line x1="209.5" y1="124.9" x2="209.5" y2="82.9" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 209.5 82.9 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="200.5" cy="124.9" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 200.5 124.9)"/>
-<text x="200.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">12</text>
-<text x="200.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W04</text>
-<line x1="254.5" y1="143.7" x2="254.5" y2="101.7" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 254.5 101.7 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="245.5" cy="143.7" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 245.5 143.7)"/>
-<text x="245.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">10</text>
-<text x="245.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W05</text>
-<line x1="299.5" y1="124.9" x2="299.5" y2="82.9" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 299.5 82.9 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="290.5" cy="124.9" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 290.5 124.9)"/>
-<text x="290.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">12</text>
-<text x="290.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W06</text>
-<line x1="344.5" y1="153.1" x2="344.5" y2="111.1" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 344.5 111.1 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="335.5" cy="153.1" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 335.5 153.1)"/>
-<text x="335.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">9</text>
-<text x="335.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W07</text>
-<line x1="389.5" y1="172.0" x2="389.5" y2="130.0" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 389.5 130.0 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="380.5" cy="172.0" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 380.5 172.0)"/>
-<text x="380.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">7</text>
-<text x="380.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W08</text>
-<line x1="434.5" y1="124.9" x2="434.5" y2="82.9" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 434.5 82.9 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="425.5" cy="124.9" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 425.5 124.9)"/>
-<text x="425.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">12</text>
-<text x="425.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W09</text>
-<line x1="479.5" y1="228.6" x2="479.5" y2="186.6" stroke="#a08b5f" stroke-width="2.4"/>
-<path d="M 479.5 186.6 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#a08b5f"/>
-<ellipse cx="470.5" cy="228.6" rx="10" ry="7" fill="#a08b5f" transform="rotate(-18 470.5 228.6)"/>
-<text x="470.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">1</text>
-<text x="470.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W10</text>
-<line x1="524.5" y1="106.0" x2="524.5" y2="64.0" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 524.5 64.0 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="515.5" cy="106.0" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 515.5 106.0)"/>
-<text x="515.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">14</text>
-<text x="515.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W11</text>
-<line x1="569.5" y1="153.1" x2="569.5" y2="111.1" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 569.5 111.1 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="560.5" cy="153.1" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 560.5 153.1)"/>
-<text x="560.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">9</text>
-<text x="560.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W12</text>
-<line x1="614.5" y1="162.6" x2="614.5" y2="120.6" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 614.5 120.6 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="605.5" cy="162.6" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 605.5 162.6)"/>
-<text x="605.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">8</text>
-<text x="605.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W13</text>
-<line x1="659.5" y1="162.6" x2="659.5" y2="120.6" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 659.5 120.6 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="650.5" cy="162.6" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 650.5 162.6)"/>
-<text x="650.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">8</text>
-<text x="650.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W14</text>
-<line x1="704.5" y1="162.6" x2="704.5" y2="120.6" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 704.5 120.6 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="695.5" cy="162.6" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 695.5 162.6)"/>
-<text x="695.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">8</text>
-<text x="695.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W15</text>
-<line x1="749.5" y1="162.6" x2="749.5" y2="120.6" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 749.5 120.6 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="740.5" cy="162.6" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 740.5 162.6)"/>
-<text x="740.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">8</text>
-<text x="740.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W16</text>
-<line x1="794.5" y1="134.3" x2="794.5" y2="92.3" stroke="#7a3b1e" stroke-width="2.4"/>
-<path d="M 794.5 92.3 q 14 4 12 18 q -2 -10 -12 -12 z" fill="#7a3b1e"/>
-<ellipse cx="785.5" cy="134.3" rx="10" ry="7" fill="#7a3b1e" transform="rotate(-18 785.5 134.3)"/>
-<text x="785.5" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2e2418">11</text>
-<text x="785.5" y="318" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#6b5732">W17</text>
-<line x1="792" y1="150" x2="792" y2="238" stroke="#4a3a22" stroke-width="1.6"/>
-<line x1="799" y1="150" x2="799" y2="238" stroke="#4a3a22" stroke-width="5"/>
-<text x="410" y="402" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2e2418">148 commits · 10 merges (6.8%) · higiene 89.80/100 (nota B) · pico às 11h de quarta</text>
-<text x="410" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-style="italic" fill="#6b5732">arquivo mais quente: web/app.js (38 toques) · 9.42 commits/semana · Ritmo bom, com alguns compassos desafinados nas mensagens.</text>
+<title>ARA 412 — Ritmo: folha de partitura da demo, clave de sol 𝄞 desenhada à mão</title>
+<rect width="820" height="460" fill="#241509"/>
+<rect x="0" width="3" height="460" fill="#1a0e05"/>
+<rect x="118" width="3" height="460" fill="#1a0e05"/>
+<rect x="236" width="3" height="460" fill="#1a0e05"/>
+<rect x="354" width="3" height="460" fill="#1a0e05"/>
+<rect x="472" width="3" height="460" fill="#1a0e05"/>
+<rect x="590" width="3" height="460" fill="#1a0e05"/>
+<rect x="708" width="3" height="460" fill="#1a0e05"/>
+<g transform="rotate(-0.4 410 230)"><rect x="18" y="14" width="784" height="432" fill="#f6eed8"/>
+<line x1="34" y1="110" x2="786" y2="110" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="121" x2="786" y2="121" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="132" x2="786" y2="132" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="143" x2="786" y2="143" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="154" x2="786" y2="154" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="206" x2="786" y2="206" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="217" x2="786" y2="217" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="228" x2="786" y2="228" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="239" x2="786" y2="239" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="250" x2="786" y2="250" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="302" x2="786" y2="302" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="313" x2="786" y2="313" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="324" x2="786" y2="324" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="335" x2="786" y2="335" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="346" x2="786" y2="346" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="398" x2="786" y2="398" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="409" x2="786" y2="409" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="420" x2="786" y2="420" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="431" x2="786" y2="431" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="34" y1="442" x2="786" y2="442" stroke="#d8c9a3" stroke-width="1"/>
+<text x="44" y="42" font-family="Georgia,serif" font-size="11" letter-spacing="3" fill="#5d4a2c">ARA 412</text>
+<text x="356" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="12" letter-spacing="4" fill="#5d4a2c">OP. 412 · PARA REPOSITÓRIO E GIT LOG</text>
+<text x="356" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="54" font-weight="bold" letter-spacing="7" fill="#2b2118">RITMO</text>
+<text x="356" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#7a3b1e">O histórico, no compasso.</text>
+<text x="44" y="146" font-family="Georgia,serif" font-size="15" font-style="italic" font-weight="bold" fill="#2b2118">Allegro moderato (♩ = 98)</text>
+<text x="648" y="146" text-anchor="end" font-family="Georgia,serif" font-size="12.5" font-style="italic" fill="#5d4a2c">semana de pico: 14 commits (2026-W11)</text>
+<line x1="34" y1="176" x2="786" y2="176" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="189" x2="786" y2="189" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="202" x2="786" y2="202" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="215" x2="786" y2="215" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="228" x2="786" y2="228" stroke="#4a3a22" stroke-width="1.4"/>
+<g transform="translate(38 151.4) scale(0.722)"><path d="M30 132 C18 146 4 140 8 126 C11 115 24 114 29 124 C33 104 35 74 37 46 C38 30 39 16 34 9 C29 2 19 7 21 18 C23 30 34 38 40 52 C48 70 52 86 44 98 C35 111 16 108 13 93 C10 78 24 69 36 76 C46 82 45 96 35 99" fill="none" stroke="#2b2118" stroke-width="3.4" stroke-linecap="round"/></g>
+<text x="92" y="199" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#2b2118">4</text>
+<text x="92" y="225" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#2b2118">4</text>
+<line x1="128.0" y1="176" x2="128.0" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="132.0" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W02</text>
+<line x1="158.6" y1="190.6" x2="158.6" y2="169.6" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="154.1" y1="185.6" x2="163.1" y2="174.6" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="153.1" cy="190.6" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 153.1 190.6)"/>
+<line x1="167.1" y1="176.6" x2="167.1" y2="214.6" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 167.1 214.6 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="176.1" cy="176.6" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 176.1 176.6)"/>
+<text x="198.1" y="181.6" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">10</text>
+<text x="176.1" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 169.1 264 L 183.1 259 M 169.1 264 L 183.1 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="210.2" y1="176" x2="210.2" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="214.2" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W03</text>
+<line x1="249.4" y1="181.7" x2="249.4" y2="219.7" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 249.4 219.7 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="258.4" cy="181.7" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 258.4 181.7)"/>
+<text x="258.4" y="165.7" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">9</text>
+<text x="258.4" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 252.2 264 L 264.6 259 M 252.2 264 L 264.6 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="292.5" y1="176" x2="292.5" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="296.5" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W04</text>
+<line x1="323.1" y1="180.3" x2="323.1" y2="159.3" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="318.6" y1="175.3" x2="327.6" y2="164.3" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="317.6" cy="180.3" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 317.6 180.3)"/>
+<line x1="331.6" y1="166.3" x2="331.6" y2="204.3" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 331.6 204.3 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="340.6" cy="166.3" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 340.6 166.3)"/>
+<text x="362.6" y="171.3" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">12</text>
+<text x="340.6" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">ff</text>
+<path d="M 323.3 264 L 358.0 259 M 323.3 264 L 358.0 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="374.8" y1="176" x2="374.8" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="378.8" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W05</text>
+<line x1="405.4" y1="190.6" x2="405.4" y2="169.6" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="400.9" y1="185.6" x2="409.9" y2="174.6" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="399.9" cy="190.6" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 399.9 190.6)"/>
+<line x1="413.9" y1="176.6" x2="413.9" y2="214.6" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 413.9 214.6 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="422.9" cy="176.6" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 422.9 176.6)"/>
+<text x="444.9" y="181.6" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">10</text>
+<text x="422.9" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 409.5 264 L 436.2 259 M 409.5 264 L 436.2 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="457.0" y1="176" x2="457.0" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="461.0" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W06</text>
+<line x1="496.1" y1="166.3" x2="496.1" y2="204.3" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 496.1 204.3 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="505.1" cy="166.3" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 505.1 166.3)"/>
+<text x="527.1" y="171.3" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">12</text>
+<text x="505.1" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">ff</text>
+<path d="M 496.6 264 L 513.6 259 M 496.6 264 L 513.6 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="539.2" y1="176" x2="539.2" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="543.2" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W07</text>
+<line x1="578.4" y1="181.7" x2="578.4" y2="219.7" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 578.4 219.7 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="587.4" cy="181.7" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 587.4 181.7)"/>
+<text x="587.4" y="165.7" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">9</text>
+<text x="587.4" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 570.5 264 L 604.3 259 M 570.5 264 L 604.3 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="621.5" y1="176" x2="621.5" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="625.5" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W08</text>
+<line x1="652.1" y1="206.0" x2="652.1" y2="185.0" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="647.6" y1="201.0" x2="656.6" y2="190.0" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="646.6" cy="206.0" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 646.6 206.0)"/>
+<line x1="660.6" y1="192.0" x2="660.6" y2="230.0" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 660.6 230.0 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="669.6" cy="192.0" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 669.6 192.0)"/>
+<text x="669.6" y="176.0" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">7</text>
+<text x="669.6" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">mf</text>
+<path d="M 664.1 264 L 675.1 259 M 664.1 264 L 675.1 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="703.8" y1="176" x2="703.8" y2="228" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="707.8" y="164" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W09</text>
+<line x1="734.4" y1="180.3" x2="734.4" y2="159.3" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="729.9" y1="175.3" x2="738.9" y2="164.3" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="728.9" cy="180.3" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 728.9 180.3)"/>
+<line x1="742.9" y1="166.3" x2="742.9" y2="204.3" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 742.9 204.3 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="751.9" cy="166.3" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 751.9 166.3)"/>
+<text x="773.9" y="171.3" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">12</text>
+<text x="751.9" y="251" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">ff</text>
+<path d="M 739.4 264 L 764.3 259 M 739.4 264 L 764.3 269" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="34" y1="294" x2="786" y2="294" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="307" x2="786" y2="307" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="320" x2="786" y2="320" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="333" x2="786" y2="333" stroke="#4a3a22" stroke-width="1.4"/>
+<line x1="34" y1="346" x2="786" y2="346" stroke="#4a3a22" stroke-width="1.4"/>
+<g transform="translate(38 269.4) scale(0.722)"><path d="M30 132 C18 146 4 140 8 126 C11 115 24 114 29 124 C33 104 35 74 37 46 C38 30 39 16 34 9 C29 2 19 7 21 18 C23 30 34 38 40 52 C48 70 52 86 44 98 C35 111 16 108 13 93 C10 78 24 69 36 76 C46 82 45 96 35 99" fill="none" stroke="#2b2118" stroke-width="3.4" stroke-linecap="round"/></g>
+<text x="92" y="317" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#2b2118">4</text>
+<text x="92" y="343" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#2b2118">4</text>
+<line x1="128.0" y1="294" x2="128.0" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="132.0" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W10</text>
+<line x1="185.1" y1="340.9" x2="185.1" y2="302.9" stroke="#a08b5f" stroke-width="2.4"/>
+<path d="M 185.1 302.9 q 13 4 11 16 q -2 -9 -11 -11 z" fill="#a08b5f"/>
+<ellipse cx="176.1" cy="340.9" rx="9.5" ry="6.7" fill="#a08b5f" transform="rotate(-18 176.1 340.9)"/>
+<text x="170.1" y="324.9" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">1</text>
+<text x="176.1" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">pp</text>
+<path d="M 174.1 382 L 178.1 377 M 174.1 382 L 178.1 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="210.2" y1="294" x2="210.2" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="214.2" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W11</text>
+<line x1="249.4" y1="274.0" x2="249.4" y2="312.0" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 249.4 312.0 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="258.4" cy="274.0" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 258.4 274.0)"/>
+<text x="280.4" y="279.0" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">14</text>
+<text x="258.4" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">ff</text>
+<path d="M 235.1 382 L 281.7 377 M 235.1 382 L 281.7 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="292.5" y1="294" x2="292.5" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="296.5" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W12</text>
+<line x1="323.1" y1="313.7" x2="323.1" y2="292.7" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="318.6" y1="308.7" x2="327.6" y2="297.7" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="317.6" cy="313.7" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 317.6 313.7)"/>
+<line x1="331.6" y1="299.7" x2="331.6" y2="337.7" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 331.6 337.7 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="340.6" cy="299.7" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 340.6 299.7)"/>
+<text x="340.6" y="283.7" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">9</text>
+<text x="340.6" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 335.4 382 L 345.9 377 M 335.4 382 L 345.9 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="374.8" y1="294" x2="374.8" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="378.8" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W13</text>
+<line x1="413.9" y1="304.9" x2="413.9" y2="342.9" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 413.9 342.9 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="422.9" cy="304.9" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 422.9 304.9)"/>
+<text x="422.9" y="288.9" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">8</text>
+<text x="422.9" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">mf</text>
+<path d="M 409.9 382 L 435.9 377 M 409.9 382 L 435.9 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="457.0" y1="294" x2="457.0" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="461.0" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W14</text>
+<line x1="496.1" y1="304.9" x2="496.1" y2="342.9" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 496.1 342.9 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="505.1" cy="304.9" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 505.1 304.9)"/>
+<text x="505.1" y="288.9" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">8</text>
+<text x="505.1" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">mf</text>
+<path d="M 498.4 382 L 511.8 377 M 498.4 382 L 511.8 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="539.2" y1="294" x2="539.2" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="543.2" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W15</text>
+<line x1="569.9" y1="318.9" x2="569.9" y2="297.9" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="565.4" y1="313.9" x2="574.4" y2="302.9" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="564.4" cy="318.9" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 564.4 318.9)"/>
+<line x1="578.4" y1="304.9" x2="578.4" y2="342.9" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 578.4 342.9 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="587.4" cy="304.9" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 587.4 304.9)"/>
+<text x="587.4" y="288.9" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">8</text>
+<text x="587.4" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">mf</text>
+<path d="M 557.2 382 L 617.5 377 M 557.2 382 L 617.5 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="621.5" y1="294" x2="621.5" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="625.5" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W16</text>
+<line x1="660.6" y1="304.9" x2="660.6" y2="342.9" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 660.6 342.9 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="669.6" cy="304.9" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 669.6 304.9)"/>
+<text x="669.6" y="288.9" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">8</text>
+<text x="669.6" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">mf</text>
+<path d="M 664.7 382 L 674.6 377 M 664.7 382 L 674.6 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="703.8" y1="294" x2="703.8" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<text x="707.8" y="282" font-family="Georgia,serif" font-size="11" font-style="italic" fill="#5d4a2c">W17</text>
+<line x1="734.4" y1="303.4" x2="734.4" y2="282.4" stroke="#5d4a2c" stroke-width="1.7"/>
+<line x1="729.9" y1="298.4" x2="738.9" y2="287.4" stroke="#5d4a2c" stroke-width="1.7"/>
+<ellipse cx="728.9" cy="303.4" rx="6" ry="4.2" fill="#5d4a2c" transform="rotate(-18 728.9 303.4)"/>
+<line x1="742.9" y1="289.4" x2="742.9" y2="327.4" stroke="#7a3b1e" stroke-width="2.4"/>
+<path d="M 742.9 327.4 q -13 -4 -11 -16 q 2 9 11 11 z" fill="#7a3b1e"/>
+<ellipse cx="751.9" cy="289.4" rx="9.5" ry="6.7" fill="#7a3b1e" transform="rotate(-18 751.9 289.4)"/>
+<text x="773.9" y="294.4" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#2b2118">11</text>
+<text x="751.9" y="369" text-anchor="middle" font-family="Georgia,serif" font-size="14.5" font-style="italic" font-weight="bold" fill="#7a3b1e">f</text>
+<path d="M 744.4 382 L 759.3 377 M 744.4 382 L 759.3 387" stroke="#5d4a2c" stroke-width="1.3" fill="none"/>
+<line x1="778" y1="294" x2="778" y2="346" stroke="#4a3a22" stroke-width="1.6"/>
+<line x1="786" y1="294" x2="786" y2="346" stroke="#2b2118" stroke-width="6"/>
+<text x="410" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#2b2118">148 commits · 10 merges (6.8%) · higiene 89.80/100 (nota B) · pico às 11h de quarta</text>
+<text x="410" y="438" text-anchor="middle" font-family="Georgia,serif" font-size="13.5" font-style="italic" fill="#5d4a2c">arquivo mais quente: web/app.js (38 toques) · 9.42 commits/semana · Ritmo bom, com alguns compassos desafinados nas mensagens.</text>
+</g>
+<g transform="rotate(1.5 724 92)">
+<polygon points="700,10 748,10 780,138 668,138" fill="#6e4423" stroke="#33200e" stroke-width="2.5"/>
+<polygon points="700,10 724,10 724,138 668,138" fill="#8a5a33" opacity="0.55"/>
+<rect x="662" y="138" width="124" height="9" rx="2" fill="#3c2612"/>
+<polygon points="712,22 736,22 744,126 704,126" fill="#f3e8cf" stroke="#33200e" stroke-width="1.6"/>
+<line x1="714" y1="40" x2="734" y2="40" stroke="#5d4a2c" stroke-width="1.3"/>
+<text x="724" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#5d4a2c">40</text>
+<line x1="713" y1="60" x2="735" y2="60" stroke="#5d4a2c" stroke-width="1.3"/>
+<text x="724" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#5d4a2c">60</text>
+<line x1="712" y1="80" x2="736" y2="80" stroke="#5d4a2c" stroke-width="1.3"/>
+<text x="724" y="76" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#5d4a2c">84</text>
+<line x1="711" y1="100" x2="737" y2="100" stroke="#5d4a2c" stroke-width="1.3"/>
+<text x="724" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#5d4a2c">108</text>
+<line x1="710" y1="120" x2="738" y2="120" stroke="#5d4a2c" stroke-width="1.3"/>
+<text x="724" y="116" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#5d4a2c">132</text>
+<line x1="724" y1="126" x2="750" y2="34" stroke="#2b2118" stroke-width="3.2"/>
+<rect x="736" y="44" width="26" height="16" fill="#c9a227" stroke="#33200e" stroke-width="1.6" transform="rotate(16 749 52)"/>
+<circle cx="724" cy="126" r="5.5" fill="#2b2118"/><circle cx="724" cy="126" r="2.2" fill="#c9a227"/>
+</g>
 </svg>
